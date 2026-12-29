@@ -201,7 +201,7 @@ document.addEventListener("DOMContentLoaded", function () {
 <body>
 <header>
   <h1>Asset sentiment &amp; price</h1>
-  <p>Last scan: 2026-12-29T12:05:03+00:00 UTC · Positive score = bullish pressure · Negative = bearish pressure</p>
+  <p>Last scan: 2026-12-29T19:52:37+00:00 UTC · Positive score = bullish pressure · Negative = bearish pressure</p>
 </header>
 <nav class="tabs">
     <button class="tab-btn" data-tab="gold" style="--accent: #C9A227">Gold</button>
@@ -216,26 +216,26 @@ document.addEventListener("DOMContentLoaded", function () {
     <section class="panel tab-panel active" id="tab-gold" style="--accent: #C9A227">
       <div class="panel-head">
         <h2>Gold</h2>
-        <span class="timestamp">as of 2026-12-29T12:05:03+00:00</span>
+        <span class="timestamp">as of 2026-12-29T19:52:37+00:00</span>
       </div>
 
       <div class="panel-body">
         <div class="panel-left">
           <div class="score-row">
-            <div class="score">+5.28</div>
-            <span class="delta">▼ -0.66 vs prior run</span>
+            <div class="score">+4.79</div>
+            <span class="delta">▼ -0.48 vs prior run</span>
           </div>
 
-          <div class="price-line">O 3,625.40 · H 3,637.70 · L 3,597.60 · C 3,600.60 <span class="muted">(GCG27.CMX, 4h bars)</span></div>
+          <div class="price-line">O 3,576.60 · H 3,580.20 · L 3,550.20 · C 3,552.80 <span class="muted">(GCG27.CMX, 4h bars)</span></div>
 
           <div class="breakdown">
             <div>
               <span class="label">Bullish coverage</span>
-              <span class="value">40 articles, tone -0.03 (finbert)</span>
+              <span class="value">40 articles, tone -0.00 (finbert)</span>
             </div>
             <div>
               <span class="label">Bearish coverage</span>
-              <span class="value">40 articles, tone +0.29 (finbert)</span>
+              <span class="value">40 articles, tone +0.24 (finbert)</span>
             </div>
           </div>
 
@@ -270,7 +270,7 @@ document.addEventListener("DOMContentLoaded", function () {
           <span class="muted small">as of 2026-12-29 · 5-trading-day windows, normal range = 1 std dev of own history</span>
         </div>
         <div class="signal-note">At least one series is inside its normal 5-day range.</div>
-        <div class="signal-lines mono"><div>Score 5-day change -2.22 (normal range ±3.54) · Price 5-day change -0.20% (normal range ±3.04%)</div><div>Expected sign +1 (price rises with the score) · Realized correlation -0.33 over 10 non-overlapping 5-day windows</div></div>
+        <div class="signal-lines mono"><div>Score 5-day change -2.22 (normal range ±3.54) · Price 5-day change -1.52% (normal range ±3.04%)</div><div>Expected sign +1 (price rises with the score) · Realized correlation -0.31 over 10 non-overlapping 5-day windows</div></div>
         <div class="muted small signal-caveat">Descriptive context, not a tested or contrarian signal. News tends to trail price, and with this little history the normal range is a rough estimate.</div>
       </div>
     
@@ -281,9 +281,9 @@ document.addEventListener("DOMContentLoaded", function () {
       </div>
       <script>
 TAB_INITS["gold"] = function () {
-  lineChart("chart-4h-gold", ["12-22 02h", "12-22 11h", "12-22 18h", "12-23 00h", "12-23 11h", "12-23 18h", "12-24 00h", "12-24 05h", "12-24 15h", "12-24 21h", "12-25 04h", "12-25 15h", "12-25 21h", "12-26 04h", "12-26 14h", "12-26 19h", "12-26 23h", "12-27 04h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h"], [9.536, 7.355, 7.551, 2.325, 8.71, 7.069, 11.002, 7.808, 6.338, -2.917, 3.457, 9.1, 2.563, 3.0, 1.529, 1.069, 2.977, 5.123, 6.301, 7.438, 4.968, 0.27, 5.931, 5.275], "#C9A227");
+  lineChart("chart-4h-gold", ["12-22 11h", "12-22 18h", "12-23 00h", "12-23 11h", "12-23 18h", "12-24 00h", "12-24 05h", "12-24 15h", "12-24 21h", "12-25 04h", "12-25 15h", "12-25 21h", "12-26 04h", "12-26 14h", "12-26 19h", "12-26 23h", "12-27 04h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h", "12-29 19h"], [7.355, 7.551, 2.325, 8.71, 7.069, 11.002, 7.808, 6.338, -2.917, 3.457, 9.1, 2.563, 3.0, 1.529, 1.069, 2.977, 5.123, 6.301, 7.438, 4.968, 0.27, 5.931, 5.275, 4.791], "#C9A227");
   lineChart("chart-daily-gold", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"], [-1.162, 1.384, 7.234, 2.336, 0.582, 1.814, 0.782, 0.67, -0.528, 3.163, 5.069, -2.927, 4.922, 9.14, 8.888, 9.459, 8.216, 7.05, 4.726, 7.695, 9.932, 7.786, 8.147, 6.035, 5.558, 5.04, 2.144, 6.287, 2.619, 5.931], "#C9A227");
-  priceChart("chart-price-gold", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"], [-1.162, 1.384, 7.234, 2.336, 0.582, 0.67, -0.528, 3.163, 5.069, -2.927, 8.888, 9.459, 8.216, 7.05, 4.726, 7.786, 8.147, 6.035, 5.558, 5.04, 2.619, 5.931], [3656.5, 3654.2, 3672.3, 3772.6001, 3810.8, 3803.2, 3854.1001, 3805.7, 3732.3999, 3751.8999, 3685.1001, 3739.3, 3670.0, 3730.1001, 3673.5, 3638.8, 3607.8, 3619.8, 3644.8, null, 3600.0, 3600.6001], ["GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCM27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", null, "GCG27.CMX", "GCG27.CMX"], "#C9A227");
+  priceChart("chart-price-gold", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"], [-1.162, 1.384, 7.234, 2.336, 0.582, 0.67, -0.528, 3.163, 5.069, -2.927, 8.888, 9.459, 8.216, 7.05, 4.726, 7.786, 8.147, 6.035, 5.558, 5.04, 2.619, 5.931], [3656.5, 3654.2, 3672.3, 3772.6001, 3810.8, 3803.2, 3854.1001, 3805.7, 3732.3999, 3751.8999, 3685.1001, 3739.3, 3670.0, 3730.1001, 3673.5, 3638.8, 3607.8, 3619.8, 3644.8, null, 3600.0, 3552.8], ["GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCM27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", "GCG27.CMX", null, "GCG27.CMX", "GCG27.CMX"], "#C9A227");
 };
       </script>
     </section>
@@ -292,26 +292,26 @@ TAB_INITS["gold"] = function () {
     <section class="panel tab-panel" id="tab-oil" style="--accent: #8A5A3B">
       <div class="panel-head">
         <h2>Oil</h2>
-        <span class="timestamp">as of 2026-12-29T12:05:03+00:00</span>
+        <span class="timestamp">as of 2026-12-29T19:52:37+00:00</span>
       </div>
 
       <div class="panel-body">
         <div class="panel-left">
           <div class="score-row">
-            <div class="score">+0.45</div>
-            <span class="delta">▼ -0.32 vs prior run</span>
+            <div class="score">+5.22</div>
+            <span class="delta">▲ +4.77 vs prior run</span>
           </div>
 
-          <div class="price-line">O 80.55 · H 81.18 · L 79.84 · C 80.37 <span class="muted">(CLG27.NYM, 4h bars)</span></div>
+          <div class="price-line">O 79.80 · H 79.88 · L 78.66 · C 78.90 <span class="muted">(CLG27.NYM, 4h bars)</span></div>
 
           <div class="breakdown">
             <div>
               <span class="label">Bullish coverage</span>
-              <span class="value">40 articles, tone -0.06 (finbert)</span>
+              <span class="value">40 articles, tone +0.00 (finbert)</span>
             </div>
             <div>
               <span class="label">Bearish coverage</span>
-              <span class="value">40 articles, tone +0.08 (finbert)</span>
+              <span class="value">40 articles, tone +0.26 (finbert)</span>
             </div>
           </div>
 
@@ -319,7 +319,7 @@ TAB_INITS["gold"] = function () {
             <span class="label">Top bullish headlines this run</span>
             <ul><li><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE51TVpZQmJXZDBQU0dmY2h0ZmpZS1NHYW9fb2xDQTZObmpMOHRjTlkxRC1CM3h0ckxtMnZBU2YyTkdIamFUb0twekdlMXZuWV9GNW9NdnhoSUd5a2RNVHZjUE5aN19xUk82cS1pdXRvT09RMDEtT3c?oc=5" target="_blank" rel="noopener">MPOB Monthly Report Imminent: Malaysia's Palm Oil Stockpiles May Surge Past 2.6 Million Tonnes as Strong El Niño Fuels Distant-Month Supply Cut Expectations - BigGo Finance</a></li>
 <li><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3BjYnl3SUYySXVkeEI3MFZuNktjTzNtMFZQbUYxcXlqaXlKM0NjaWVRZGdiYVY2RmFBWDY2bUh4NHM2Y2p6dnJTTUtvVnFUTlBEWVJsb2JxVW9BU3dQVk96TjlXOHVHTExQQnpnSFNENGJXZkJ5TGpPYnBrNkFvVjY2SlQ0V1FxQXNwR0ZNQTdwc3BPd2RhWi1fcnFmZXB3cEg4?oc=5" target="_blank" rel="noopener">Iraq Plans to Invite U.S. Oil Majors to Significantly Boost Production - Moomoo</a></li>
-<li><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE0tazZoMXNjRjhIY1U2T1RELWVQcjNJenBzYWhMWjRNX29ydFBBWEJJejhwVjZ2QnZ3dWlyNVJjZW5mdEcwVnNzYzE1TEhFVnJLNV9VaWoxVTBLcE9tc1c0YmNn?oc=5" target="_blank" rel="noopener">Current price of oil as of October 16, 2026 - Fortune</a></li></ul>
+<li><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmMnZtSmNNYVJuZUhVV2NmOHdBOFRZLU9NbzhHQzRrNUNJOHZtYXItai0tLWVOa092dWxRQ2hsUWdaSXcyZG9MSElCRnkwSVZ4NEdYRGxnWXFEa2MzUzBvVWt3?oc=5" target="_blank" rel="noopener">Current price of oil as of November 19, 2026 - Fortune</a></li></ul>
           </div>
 
           <div class="headlines">
@@ -340,13 +340,13 @@ TAB_INITS["gold"] = function () {
       </div>
 
       
-      <div class="signal" style="--sig: #8A8F9C">
+      <div class="signal" style="--sig: #4C9F70">
         <div class="signal-head">
-          <span class="status">No signal</span>
+          <span class="status">Confirming</span>
           <span class="muted small">as of 2026-12-29 · 5-trading-day windows, normal range = 1 std dev of own history</span>
         </div>
-        <div class="signal-note">At least one series is inside its normal 5-day range.</div>
-        <div class="signal-lines mono"><div>Score 5-day change -5.16 (normal range ±2.96) · Price 5-day change -4.39% (normal range ±4.88%)</div><div>Expected sign +1 (price rises with the score) · Realized correlation -0.13 over 12 non-overlapping 5-day windows</div></div>
+        <div class="signal-note">Score and price both moved beyond normal, in the expected direction.</div>
+        <div class="signal-lines mono"><div>Score 5-day change -5.16 (normal range ±2.96) · Price 5-day change -6.14% (normal range ±4.90%)</div><div>Expected sign +1 (price rises with the score) · Realized correlation -0.08 over 12 non-overlapping 5-day windows</div></div>
         <div class="muted small signal-caveat">Descriptive context, not a tested or contrarian signal. News tends to trail price, and with this little history the normal range is a rough estimate.</div>
       </div>
     
@@ -357,9 +357,9 @@ TAB_INITS["gold"] = function () {
       </div>
       <script>
 TAB_INITS["oil"] = function () {
-  lineChart("chart-4h-oil", ["12-22 02h", "12-22 11h", "12-22 18h", "12-23 00h", "12-23 11h", "12-23 18h", "12-24 00h", "12-24 05h", "12-24 15h", "12-24 21h", "12-25 04h", "12-25 15h", "12-25 21h", "12-26 04h", "12-26 14h", "12-26 19h", "12-26 23h", "12-27 04h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h"], [8.23, 4.756, 4.815, 1.995, -2.637, 5.825, 8.009, 3.616, 4.458, 5.79, 6.512, 4.668, 4.691, 2.574, 3.661, 0.969, 9.178, 9.21, 7.48, 7.139, 3.379, 3.716, 0.77, 0.448], "#8A5A3B");
+  lineChart("chart-4h-oil", ["12-22 11h", "12-22 18h", "12-23 00h", "12-23 11h", "12-23 18h", "12-24 00h", "12-24 05h", "12-24 15h", "12-24 21h", "12-25 04h", "12-25 15h", "12-25 21h", "12-26 04h", "12-26 14h", "12-26 19h", "12-26 23h", "12-27 04h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h", "12-29 19h"], [4.756, 4.815, 1.995, -2.637, 5.825, 8.009, 3.616, 4.458, 5.79, 6.512, 4.668, 4.691, 2.574, 3.661, 0.969, 9.178, 9.21, 7.48, 7.139, 3.379, 3.716, 0.77, 0.448, 5.222], "#8A5A3B");
   lineChart("chart-daily-oil", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"], [10.7, 5.103, 5.326, 1.817, 2.492, 4.631, 6.708, 4.196, 4.347, 6.985, 2.644, 4.707, 6.361, 3.501, 1.824, 6.028, 3.224, 1.095, 2.726, 0.464, -0.444, 2.005, 5.934, 1.728, 5.468, 5.29, 4.096, 7.943, 3.548, 0.77], "#8A5A3B");
-  priceChart("chart-price-oil", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"], [10.7, 5.103, 5.326, 1.817, 2.492, 4.196, 4.347, 6.985, 2.644, 4.707, 1.824, 6.028, 3.224, 1.095, 2.726, 2.005, 5.934, 1.728, 5.468, 5.29, 3.548, 0.77], [82.81, 85.92, 87.13, 85.27, 83.03, 81.29, 82.18, 82.1, 82.0, 78.01, 77.67, 75.82, 78.87, 80.66, 80.77, 81.27, 84.06, 81.19, 80.53, null, 79.94, 80.37], ["CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLG27.NYM", "CLG27.NYM", "CLG27.NYM", "CLG27.NYM", "CLG27.NYM", "CLG27.NYM", null, "CLG27.NYM", "CLG27.NYM"], "#8A5A3B");
+  priceChart("chart-price-oil", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"], [10.7, 5.103, 5.326, 1.817, 2.492, 4.196, 4.347, 6.985, 2.644, 4.707, 1.824, 6.028, 3.224, 1.095, 2.726, 2.005, 5.934, 1.728, 5.468, 5.29, 3.548, 0.77], [82.81, 85.92, 87.13, 85.27, 83.03, 81.29, 82.18, 82.1, 82.0, 78.01, 77.67, 75.82, 78.87, 80.66, 80.77, 81.27, 84.06, 81.19, 80.53, null, 79.94, 78.9], ["CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLF27.NYM", "CLG27.NYM", "CLG27.NYM", "CLG27.NYM", "CLG27.NYM", "CLG27.NYM", "CLG27.NYM", null, "CLG27.NYM", "CLG27.NYM"], "#8A5A3B");
 };
       </script>
     </section>
@@ -368,26 +368,26 @@ TAB_INITS["oil"] = function () {
     <section class="panel tab-panel" id="tab-us-dollar" style="--accent: #4C9F70">
       <div class="panel-head">
         <h2>US Dollar</h2>
-        <span class="timestamp">as of 2026-12-29T12:05:03+00:00</span>
+        <span class="timestamp">as of 2026-12-29T19:52:37+00:00</span>
       </div>
 
       <div class="panel-body">
         <div class="panel-left">
           <div class="score-row">
-            <div class="score">+9.15</div>
-            <span class="delta">▲ +8.81 vs prior run</span>
+            <div class="score">+4.28</div>
+            <span class="delta">▼ -4.88 vs prior run</span>
           </div>
 
-          <div class="price-line">O 106.48 · H 106.50 · L 106.27 · C 106.37 <span class="muted">(DX-Y.NYB, 4h bars)</span></div>
+          <div class="price-line">O 106.51 · H 106.83 · L 106.51 · C 106.83 <span class="muted">(DX-Y.NYB, 4h bars)</span></div>
 
           <div class="breakdown">
             <div>
               <span class="label">Bullish coverage</span>
-              <span class="value">40 articles, tone +0.05 (finbert)</span>
+              <span class="value">40 articles, tone -0.00 (finbert)</span>
             </div>
             <div>
               <span class="label">Bearish coverage</span>
-              <span class="value">32 articles, tone +0.26 (finbert)</span>
+              <span class="value">40 articles, tone +0.22 (finbert)</span>
             </div>
           </div>
 
@@ -400,9 +400,9 @@ TAB_INITS["oil"] = function () {
 
           <div class="headlines">
             <span class="label">Top bearish headlines this run</span>
-            <ul><li><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5tWFhxb09SRDVQWG1COF94cnlxUE5jSEZ0ZzE0NjE5Q3RscmRCU25HVjRzeEk3T0pMckNsUk1FbnpZRUtKN1M0MW1JTVFiRy0zY3VLeWJJdmVHNVlVLXFic0hnRS1MQ3d1MXZMekZybXpvWmRzbjRkM05vODcxUQ?oc=5" target="_blank" rel="noopener">FX Daily: Fed dots to keep dollar in check - ING THINK Economic and financial analysis | ING THINK</a></li>
-<li><a href="https://news.google.com/rss/articles/CBMiogFBVV95cUxPTXQzWFpSaHIzMzE4WjNuY2JNMFpmTmktQy1EQ0NGLVppTVNuM2laVFUwQi1FVFpPYmQ5TnA4TFhpOE9JUHptd00tWXFnUGNNTlBjVmwxMnBGbjhQNFkwWGNJblZUM0lQQklBRTQtT2JUSGgtVUpJTnBuOVEyQXpXaFlwcHF4S1kwTHVpQ2otbFZzWER1ZnJodWM2WUFVc3A2c3c?oc=5" target="_blank" rel="noopener">US Dollar Price Forecast: Dollar Hits 19-Month High vs Euro, DXY Eyes 104.75 as EUR/USD, GBP/USD Fall - Yahoo Finance</a></li>
-<li><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxQclBwalB5bkFIQVRLaXc3bHdrSFEteXF1NllCaTVjU08zRnlNckhhSzlvT3lOQ1FpNTZhQzh1VFVBVjJzaVc3Wkd4WXhVcURZV1BtUGttNEdRUS1RNkxQYU1jNHptUGgtMEhaVGNQdkRLTVl4bnNTeDJHMG9pYkV0dld0OXVDT0ZERHV1eGM0WGw1VVlEeFVIWElYNFlCRUtBd1ItU2tCcXNheWs?oc=5" target="_blank" rel="noopener">Dollar range-bound as markets price dovish Fed response - Reuters</a></li></ul>
+            <ul><li><a href="https://news.google.com/rss/articles/CBMizgFBVV95cUxPRUh4N1R3RHhxdnhDcjExRlR6cWcwczdBRjIyeU9nbDVSenFQVmFudFpBSVVkblpvZXpOa0hUTTlUem1YX3pQN2hkbmdNTzFfSmJSaDNYOG9TUnpnNnV0TnJzLXNKOS1xMWNIaGRhcnF2OUlOUnNRb0NQLU5DdUtON2k3Qi1obzVPdkdZblRwNDRGaXBPaVpab0RVTjY2ZHRwWGN5eUZyUGJEUnJMdFBSVERycDNqR043dkFKeFg4Sl9tVTNtdWcxUGR4ZXhZUQ?oc=5" target="_blank" rel="noopener">Upbeat US Inflation Lifts the Dollar as Stocks Sell Off, While Bitcoin Slips to $46K - FXEmpire</a></li>
+<li><a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUjdPQmxRYl9tdzB5c1dLY3BBeGtYNGZjTTZzREE2RFNzOTc5NUxfa1FqVmVrWkFacGdVTlA0YUQwYWh2QTJaMXN5TmNqLUxISVZlaVVwUmk5Z0VtbC1mYU1yLTY5S2pnWFJpeDR6V2pHajU4SlhNQXlBSFFuQW15Y0RfMzBhUDI3?oc=5" target="_blank" rel="noopener">Can the US have both a strong dollar and strong manufacturing? - Aposto</a></li>
+<li><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5tWFhxb09SRDVQWG1COF94cnlxUE5jSEZ0ZzE0NjE5Q3RscmRCU25HVjRzeEk3T0pMckNsUk1FbnpZRUtKN1M0MW1JTVFiRy0zY3VLeWJJdmVHNVlVLXFic0hnRS1MQ3d1MXZMekZybXpvWmRzbjRkM05vODcxUQ?oc=5" target="_blank" rel="noopener">FX Daily: Fed dots to keep dollar in check - ING THINK Economic and financial analysis | ING THINK</a></li></ul>
           </div>
         </div>
 
@@ -422,7 +422,7 @@ TAB_INITS["oil"] = function () {
           <span class="muted small">as of 2026-12-29 · 5-trading-day windows, normal range = 1 std dev of own history</span>
         </div>
         <div class="signal-note">At least one series is inside its normal 5-day range.</div>
-        <div class="signal-lines mono"><div>Score 5-day change +0.83 (normal range ±3.14) · Price 5-day change +0.24% (normal range ±0.57%)</div><div>Expected sign +1 (price rises with the score) · Realized correlation +0.02 over 15 non-overlapping 5-day windows</div></div>
+        <div class="signal-lines mono"><div>Score 5-day change +0.83 (normal range ±3.14) · Price 5-day change +0.67% (normal range ±0.57%)</div><div>Expected sign +1 (price rises with the score) · Realized correlation +0.04 over 15 non-overlapping 5-day windows</div></div>
         <div class="muted small signal-caveat">Descriptive context, not a tested or contrarian signal. News tends to trail price, and with this little history the normal range is a rough estimate.</div>
       </div>
     
@@ -433,9 +433,9 @@ TAB_INITS["oil"] = function () {
       </div>
       <script>
 TAB_INITS["us-dollar"] = function () {
-  lineChart("chart-4h-us-dollar", ["12-22 02h", "12-22 11h", "12-22 18h", "12-23 00h", "12-23 11h", "12-23 18h", "12-24 00h", "12-24 05h", "12-24 15h", "12-24 21h", "12-25 04h", "12-25 15h", "12-25 21h", "12-26 04h", "12-26 14h", "12-26 19h", "12-26 23h", "12-27 04h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h"], [-0.876, -0.67, 0.072, -0.78, -4.624, -4.119, 1.569, -3.314, 0.076, -1.61, -2.568, -2.506, -1.611, -0.597, -1.392, -3.319, -3.529, -4.124, -3.953, -2.531, -2.51, 2.69, 0.342, 9.154], "#4C9F70");
+  lineChart("chart-4h-us-dollar", ["12-22 11h", "12-22 18h", "12-23 00h", "12-23 11h", "12-23 18h", "12-24 00h", "12-24 05h", "12-24 15h", "12-24 21h", "12-25 04h", "12-25 15h", "12-25 21h", "12-26 04h", "12-26 14h", "12-26 19h", "12-26 23h", "12-27 04h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h", "12-29 19h"], [-0.67, 0.072, -0.78, -4.624, -4.119, 1.569, -3.314, 0.076, -1.61, -2.568, -2.506, -1.611, -0.597, -1.392, -3.319, -3.529, -4.124, -3.953, -2.531, -2.51, 2.69, 0.342, 9.154, 4.277], "#4C9F70");
   lineChart("chart-daily-us-dollar", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"], [-1.878, -0.991, 1.271, 3.265, 1.582, 1.562, -1.367, 1.472, -2.268, -1.407, -1.992, -2.738, -4.798, -6.001, -4.31, 1.785, -1.41, 0.565, 0.991, 2.156, 0.92, -0.278, -0.491, -3.174, -0.82, -2.228, -2.209, -3.536, 0.09, 0.342], "#4C9F70");
-  priceChart("chart-price-us-dollar", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"], [-1.878, -0.991, 1.271, 3.265, 1.582, 1.472, -2.268, -1.407, -1.992, -2.738, -4.31, 1.785, -1.41, 0.565, 0.991, -0.278, -0.491, -3.174, -0.82, -2.228, 0.09, 0.342], [104.431, 104.412, 104.774, 105.08, 104.905, 104.669, 104.753, 104.763, 105.563, 105.075, 105.914, 105.698, 106.584, 106.024, 106.293, 106.216, 106.113, 106.347, 106.064, null, 106.469, 106.368], ["DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", null, "DX-Y.NYB", "DX-Y.NYB"], "#4C9F70");
+  priceChart("chart-price-us-dollar", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"], [-1.878, -0.991, 1.271, 3.265, 1.582, 1.472, -2.268, -1.407, -1.992, -2.738, -4.31, 1.785, -1.41, 0.565, 0.991, -0.278, -0.491, -3.174, -0.82, -2.228, 0.09, 0.342], [104.431, 104.412, 104.774, 105.08, 104.905, 104.669, 104.753, 104.763, 105.563, 105.075, 105.914, 105.698, 106.584, 106.024, 106.293, 106.216, 106.113, 106.347, 106.064, null, 106.469, 106.826], ["DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", "DX-Y.NYB", null, "DX-Y.NYB", "DX-Y.NYB"], "#4C9F70");
 };
       </script>
     </section>
@@ -444,26 +444,26 @@ TAB_INITS["us-dollar"] = function () {
     <section class="panel tab-panel" id="tab-s-p-500" style="--accent: #4C8CA8">
       <div class="panel-head">
         <h2>S&P 500</h2>
-        <span class="timestamp">as of 2026-12-29T12:05:03+00:00</span>
+        <span class="timestamp">as of 2026-12-29T19:52:37+00:00</span>
       </div>
 
       <div class="panel-body">
         <div class="panel-left">
           <div class="score-row">
-            <div class="score">+0.90</div>
-            <span class="delta">▼ -4.72 vs prior run</span>
+            <div class="score">+3.28</div>
+            <span class="delta">▲ +2.38 vs prior run</span>
           </div>
 
-          <div class="price-line">O 7,480.00 · H 7,487.00 · L 7,467.25 · C 7,468.25 <span class="muted">(ESH27.CME, 4h bars)</span></div>
+          <div class="price-line">O 7,456.75 · H 7,462.50 · L 7,438.00 · C 7,449.00 <span class="muted">(ESH27.CME, 4h bars)</span></div>
 
           <div class="breakdown">
             <div>
               <span class="label">Bullish coverage</span>
-              <span class="value">39 articles, tone -0.26 (finbert)</span>
+              <span class="value">39 articles, tone -0.20 (finbert)</span>
             </div>
             <div>
               <span class="label">Bearish coverage</span>
-              <span class="value">40 articles, tone +0.32 (finbert)</span>
+              <span class="value">40 articles, tone +0.39 (finbert)</span>
             </div>
           </div>
 
@@ -476,9 +476,9 @@ TAB_INITS["us-dollar"] = function () {
 
           <div class="headlines">
             <span class="label">Top bearish headlines this run</span>
-            <ul><li><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE0tY1RiS3BadWcwVVMwU2oteTAzRVdyVEpSeUwtUGJOU3RZV3BmOEJQRmtrT25udndSRVUxRDVpSkRCLUdCS2lDc3dTRm9Ja19qNzh3MlNXVDVDM0UwQXItVWgyMUJnaV9xY2RlWEJmbnBCWWE1ZEdz0gF8QVVfeXFMUDFCSzhsWkpPUEpfV1BiOTNJUkJCbGNwaFVlUmtCcm42WTNmaXF6RVdpbnNwcWJOV1V6QWRtSjVMdFBuLU5kSmFwM0Q5S0ZQOVdPdVVlMGh3dVQyQnAtY0lXcU9xbjN0NE5pYUU1MEM5cU1WN25lc3pYUmpJaQ?oc=5" target="_blank" rel="noopener">S&P 500 and Dow close in correction; Nasdaq erases 2026 gain as AI rout picks up steam - CNBC</a></li>
-<li><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRzR5dnQtOG0tV3VFLW5jNUFaY3JjNG4wNEItUm1lT0UtSjZOdVo3S0g2QVRJTEVaRGI3ZndUeUhQOWdmZjIxcl9KTGpaanh4V3JpcVVtUFJNWmNLUUNhdUtST25nSU1GUnFWUWhkMEJDaGRTNU1OWUxKbllpWEFrWEhXY25GWE9jV3dYZlBOd2pQbWxjYmFkUlJ2aTFBMjlSNGR6dWVpZXZsa2tUbmVrdV9WN3NSVTR6YkJKTW9VREh1dUk2ZUtTeHBuc2dNcGNORU5wb2RB?oc=5" target="_blank" rel="noopener">Nasdaq and S&P 500 Falls as Cuba Strike Sends Shockwaves Through Global Markets - TradingView</a></li>
-<li><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxNQmZpSXpmaS12LS1ibGNhcXVUQ1piVzdzRDNJWHRZel9yWTlRQjdQUjFfODBwVS1LQzFzUmo3NkZZRmFXMm9UcG9hN3JFV1Z1Y0trZVRIUXR5NWt4ZUtlMVB4TEwtLWk4UDFhcXY0SHg0ekxEcmQ4bGt0VWJYNUhwMlRicFRGMWZycHl2N29WOUpFdw?oc=5" target="_blank" rel="noopener">S&P 500 falls on AI chip curbs as U.S. strikes Cuba - Crain's New York Business</a></li></ul>
+            <ul><li><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRzR5dnQtOG0tV3VFLW5jNUFaY3JjNG4wNEItUm1lT0UtSjZOdVo3S0g2QVRJTEVaRGI3ZndUeUhQOWdmZjIxcl9KTGpaanh4V3JpcVVtUFJNWmNLUUNhdUtST25nSU1GUnFWUWhkMEJDaGRTNU1OWUxKbllpWEFrWEhXY25GWE9jV3dYZlBOd2pQbWxjYmFkUlJ2aTFBMjlSNGR6dWVpZXZsa2tUbmVrdV9WN3NSVTR6YkJKTW9VREh1dUk2ZUtTeHBuc2dNcGNORU5wb2RB?oc=5" target="_blank" rel="noopener">Nasdaq and S&P 500 Falls as Cuba Strike Sends Shockwaves Through Global Markets - TradingView</a></li>
+<li><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxNRWJGS1BLWFlqemdsX2ZsTXFncW91MURmcGFUNXctaURvdjVEdnlqUXdrRVA1eVh4OUZhNTVQT29MYXNPZlFULU5VcEJxRnNSVVBEWDV3d3FiVEFxOW5ibGl3V3RWU25XazUyMFdYc3NyVklJUDlpSE8xOS1uVk83aE4yWXRkVkdZa2dvNFBfaWk1UEZ6TWtNM2hR?oc=5" target="_blank" rel="noopener">Markets News, Dec. 28, 2026: Major Indexes Fall to Start Holiday-Shortened Week After U.S. Launches Strikes Against Cuba - Investopedia</a></li>
+<li><a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxQWU9fcWFldnNOX0pQVU9zc1UyNnl4OGttUVY2UlhPQ3RqQzZibU1wMHI1d0NNU3otWk9tMjVxYzUyRThNNjYxWEhGQy10ZzIySmNfcFdfZDhIQlBUbU1pUkxCQTl2Q3ZIX2ticmZ6c19HMDUybkpxUXBrYmhRRUJEcHltMWVlVU5ScWROR1pkUWNPQk9xRk1kY0lUU1NYdXg5NzlvNE0yQ2FCSDFNQXRsVlp6Q2kyWkJlMll1OXNYbG43ZVZ5NlZ6R3l0RG5EVHdsMUpxUW9pb2pOR2IzeHd3b2hFRXo?oc=5" target="_blank" rel="noopener">Prediction: A Bear Market Is Coming. Here's What 100 Years of Market History Says Every Investor Should Do Now. - The Motley Fool</a></li></ul>
           </div>
         </div>
 
@@ -498,7 +498,7 @@ TAB_INITS["us-dollar"] = function () {
           <span class="muted small">as of 2026-12-29 · 5-trading-day windows, normal range = 1 std dev of own history</span>
         </div>
         <div class="signal-note">At least one series is inside its normal 5-day range.</div>
-        <div class="signal-lines mono"><div>Score 5-day change +5.90 (normal range ±4.32) · Price 5-day change +1.17% (normal range ±2.54%)</div><div>Expected sign +1 (price rises with the score) · Realized correlation -0.44 over 13 non-overlapping 5-day windows</div></div>
+        <div class="signal-lines mono"><div>Score 5-day change +5.90 (normal range ±4.32) · Price 5-day change +0.91% (normal range ±2.53%)</div><div>Expected sign +1 (price rises with the score) · Realized correlation -0.45 over 13 non-overlapping 5-day windows</div></div>
         <div class="muted small signal-caveat">Descriptive context, not a tested or contrarian signal. News tends to trail price, and with this little history the normal range is a rough estimate.</div>
       </div>
     
@@ -509,9 +509,9 @@ TAB_INITS["us-dollar"] = function () {
       </div>
       <script>
 TAB_INITS["s-p-500"] = function () {
-  lineChart("chart-4h-s-p-500", ["12-22 02h", "12-22 11h", "12-22 18h", "12-23 00h", "12-23 11h", "12-23 18h", "12-24 00h", "12-24 05h", "12-24 15h", "12-24 21h", "12-25 04h", "12-25 15h", "12-25 21h", "12-26 04h", "12-26 14h", "12-26 19h", "12-26 23h", "12-27 04h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h"], [1.946, -5.06, 2.28, 6.274, 7.23, 4.399, 0.141, 4.842, 4.587, -2.42, -3.888, -0.39, -1.076, 5.492, 2.525, 1.188, 0.857, 4.18, 4.741, 1.426, -1.492, 3.325, 5.62, 0.895], "#4C8CA8");
+  lineChart("chart-4h-s-p-500", ["12-22 11h", "12-22 18h", "12-23 00h", "12-23 11h", "12-23 18h", "12-24 00h", "12-24 05h", "12-24 15h", "12-24 21h", "12-25 04h", "12-25 15h", "12-25 21h", "12-26 04h", "12-26 14h", "12-26 19h", "12-26 23h", "12-27 04h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h", "12-29 19h"], [-5.06, 2.28, 6.274, 7.23, 4.399, 0.141, 4.842, 4.587, -2.42, -3.888, -0.39, -1.076, 5.492, 2.525, 1.188, 0.857, 4.18, 4.741, 1.426, -1.492, 3.325, 5.62, 0.895, 3.276], "#4C8CA8");
   lineChart("chart-daily-s-p-500", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"], [0.346, -2.732, 5.881, 5.234, 1.616, 4.012, 2.838, 3.71, 2.542, 1.574, -0.104, 0.801, -0.795, -3.159, -1.109, 2.391, 3.399, -4.629, -1.573, -3.363, -3.262, -2.174, -0.278, 5.968, 1.787, -1.785, 2.516, 3.449, 0.917, 5.62], "#4C8CA8");
-  priceChart("chart-price-s-p-500", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"], [0.346, -2.732, 5.881, 5.234, 1.616, 3.71, 2.542, 1.574, -0.104, 0.801, -1.109, 2.391, 3.399, -4.629, -1.573, -2.174, -0.278, 5.968, 1.787, -1.785, 0.917, 5.62], [7373.25, 7373.25, 7432.0, 7422.0, 7297.25, 7227.5, 7243.0, 7220.0, 7074.75, 7023.75, 7078.75, 6999.25, 7043.5, 7258.0, 7369.75, 7393.5, 7382.0, 7423.75, 7496.75, null, 7475.75, 7468.25], ["ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", null, "ESH27.CME", "ESH27.CME"], "#4C8CA8");
+  priceChart("chart-price-s-p-500", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"], [0.346, -2.732, 5.881, 5.234, 1.616, 3.71, 2.542, 1.574, -0.104, 0.801, -1.109, 2.391, 3.399, -4.629, -1.573, -2.174, -0.278, 5.968, 1.787, -1.785, 0.917, 5.62], [7373.25, 7373.25, 7432.0, 7422.0, 7297.25, 7227.5, 7243.0, 7220.0, 7074.75, 7023.75, 7078.75, 6999.25, 7043.5, 7258.0, 7369.75, 7393.5, 7382.0, 7423.75, 7496.75, null, 7475.75, 7449.0], ["ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESZ26.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", "ESH27.CME", null, "ESH27.CME", "ESH27.CME"], "#4C8CA8");
 };
       </script>
     </section>
@@ -520,26 +520,26 @@ TAB_INITS["s-p-500"] = function () {
     <section class="panel tab-panel" id="tab-nasdaq" style="--accent: #8B5FBF">
       <div class="panel-head">
         <h2>Nasdaq</h2>
-        <span class="timestamp">as of 2026-12-29T12:05:03+00:00</span>
+        <span class="timestamp">as of 2026-12-29T19:52:37+00:00</span>
       </div>
 
       <div class="panel-body">
         <div class="panel-left">
           <div class="score-row">
-            <div class="score">+2.11</div>
-            <span class="delta">▲ +1.04 vs prior run</span>
+            <div class="score">+1.74</div>
+            <span class="delta">▼ -0.36 vs prior run</span>
           </div>
 
-          <div class="price-line">O 28,207.25 · H 28,252.00 · L 28,077.50 · C 28,081.75 <span class="muted">(NQH27.CME, 4h bars)</span></div>
+          <div class="price-line">O 28,153.50 · H 28,157.25 · L 27,962.75 · C 28,002.75 <span class="muted">(NQH27.CME, 4h bars)</span></div>
 
           <div class="breakdown">
             <div>
               <span class="label">Bullish coverage</span>
-              <span class="value">38 articles, tone -0.23 (finbert)</span>
+              <span class="value">37 articles, tone -0.27 (finbert)</span>
             </div>
             <div>
               <span class="label">Bearish coverage</span>
-              <span class="value">39 articles, tone +0.36 (finbert)</span>
+              <span class="value">37 articles, tone +0.36 (finbert)</span>
             </div>
           </div>
 
@@ -552,9 +552,9 @@ TAB_INITS["s-p-500"] = function () {
 
           <div class="headlines">
             <span class="label">Top bearish headlines this run</span>
-            <ul><li><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQWlpekFaeFotQ2VUaXY5dmdtRFhpVTA4MzVVRTNrV3BUNjdscVBTcEZkUjU4enQzWk1BSE41S0NXd2lyYVp1VGptemRnSFN5c2VVYV93d2NjVFZVZFloUjF4RmMyVF9jRUJ3c3ZjZF85bWVObGxwdXRkUXRjWHhlQ1U1b2REdFV1bkprOVM4Yi1CRTlyX2szeW4xSzVIYjNGcmxWN0R5MHoySGRJVWw4UUxnUE0xM3VIOE8wVlZDR2psNjBjVjRXajdUb2YxYWRiNkZ4SmtIaG9icXJn0gHiAUFVX3lxTE5vN0pvelZMUmUzTmZFTnltZXZoUXZONEg0OGtIT2pYMHBsUTRCVFJqcjhhMWRBV3hVV0VxU2V1UWQzUVlMQVZVZmx6a3FFOUZuX3p2NFJtNTE4YnhRWWhuUjZZZ01qQ1d5TGEyTnRaVVNWOTdnZ3RXRDgweTFMdFhINUdCYkpYR240RThZX1FZWmswVGxGYmxNZmZ2NjNReG5ObkR3ckZkbUtrZklTWEQwdWg4amZVcHdTbURkNEt3V2dVWXBYRlZPVm1jOFR2VjNxeXh4QnZPLTNpdzNXM3p3Z1E?oc=5" target="_blank" rel="noopener">South Korean shares rise over 1% as tech stocks gain; won strengthens - The Economic Times</a></li>
-<li><a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRzR5dnQtOG0tV3VFLW5jNUFaY3JjNG4wNEItUm1lT0UtSjZOdVo3S0g2QVRJTEVaRGI3ZndUeUhQOWdmZjIxcl9KTGpaanh4V3JpcVVtUFJNWmNLUUNhdUtST25nSU1GUnFWUWhkMEJDaGRTNU1OWUxKbllpWEFrWEhXY25GWE9jV3dYZlBOd2pQbWxjYmFkUlJ2aTFBMjlSNGR6dWVpZXZsa2tUbmVrdV9WN3NSVTR6YkJKTW9VREh1dUk2ZUtTeHBuc2dNcGNORU5wb2RB?oc=5" target="_blank" rel="noopener">Nasdaq and S&P 500 Falls as Cuba Strike Sends Shockwaves Through Global Markets - TradingView</a></li>
-<li><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNREVEM3ZIUVhnRU8waTduc05RTS00SnBNYkpmdWtVVmhqUGNlOVdNUFRtMXRISjhwajAyYVBGNlEwZDRMcUpMbFBEQ2VTTWtvZXY2Q29VMW05T21uNHd6dTZPQW80UmdRcjVTY2lsd2Q0b3o1Mm5FQVdaVUFwSW1KTloyWV81WjliTENSNXhKc0ZOeHlOWGc?oc=5" target="_blank" rel="noopener">Micron Just Broke Support, So Buy MUU Into Strength (NASDAQ:MU) - Seeking Alpha</a></li></ul>
+            <ul><li><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxNREVEM3ZIUVhnRU8waTduc05RTS00SnBNYkpmdWtVVmhqUGNlOVdNUFRtMXRISjhwajAyYVBGNlEwZDRMcUpMbFBEQ2VTTWtvZXY2Q29VMW05T21uNHd6dTZPQW80UmdRcjVTY2lsd2Q0b3o1Mm5FQVdaVUFwSW1KTloyWV81WjliTENSNXhKc0ZOeHlOWGc?oc=5" target="_blank" rel="noopener">Micron Just Broke Support, So Buy MUU Into Strength (NASDAQ:MU) - Seeking Alpha</a></li>
+<li><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNQUlLSjNPNXBPclZkZjlKN1g0SGh5ZmJ2UF9ITVFrMUlxVjlDbGpvalNUVWg2QUdWZG03UjZ2ekZpbjNXdXdfTFVXeWEyQUhtek9wYlVXUlJiWUo5V1Y1Xy1qaUtIWFVqdE5rV2xFZ1JsaWdoMW9RX2JuS2NPMnp4aVhxMGMzaVZMODJQQUZfSnMyNjBlemstQkFvTkpGVHUwTDFzbDhhSHBDTmJxSjJvNg?oc=5" target="_blank" rel="noopener">Tech stocks fall and help break Wall Street’s 4-day winning streak - Los Angeles Times</a></li>
+<li><a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxOWUU5N3ZHYnNVcjlpeU5lQ3VWZ3V6eVM5WS00VmwxNzFzZTZpbHotN2JDblB2Q3hQN0lSWk1GZ29Ub3BtWWpoTExPb0tjVEtmOUgwQ1I4RGJDRU85LS1wVTBaLTFfX3oyVFdXd3JudlpfS1NBc0oxeXJLWkFGVHBicEN3YU9iME91SlpVMUJuQ0xGQmljMXJEX2RUT3BLTnRvOGZkTnJWQQ?oc=5" target="_blank" rel="noopener">Video FTSE Breaks Below 7000 Nasdaq NDAQ Tests Trend Support - Forex.com</a></li></ul>
           </div>
         </div>
 
@@ -574,7 +574,7 @@ TAB_INITS["s-p-500"] = function () {
           <span class="muted small">as of 2026-12-29 · 5-trading-day windows, normal range = 1 std dev of own history</span>
         </div>
         <div class="signal-note">At least one series is inside its normal 5-day range.</div>
-        <div class="signal-lines mono"><div>Score 5-day change +0.13 (normal range ±5.37) · Price 5-day change +1.04% (normal range ±3.67%)</div><div>Expected sign +1 (price rises with the score) · Realized correlation -0.29 over 13 non-overlapping 5-day windows</div></div>
+        <div class="signal-lines mono"><div>Score 5-day change +0.13 (normal range ±5.37) · Price 5-day change +0.76% (normal range ±3.67%)</div><div>Expected sign +1 (price rises with the score) · Realized correlation -0.29 over 13 non-overlapping 5-day windows</div></div>
         <div class="muted small signal-caveat">Descriptive context, not a tested or contrarian signal. News tends to trail price, and with this little history the normal range is a rough estimate.</div>
       </div>
     
@@ -585,9 +585,9 @@ TAB_INITS["s-p-500"] = function () {
       </div>
       <script>
 TAB_INITS["nasdaq"] = function () {
-  lineChart("chart-4h-nasdaq", ["12-22 02h", "12-22 11h", "12-22 18h", "12-23 00h", "12-23 11h", "12-23 18h", "12-24 00h", "12-24 05h", "12-24 15h", "12-24 21h", "12-25 04h", "12-25 15h", "12-25 21h", "12-26 04h", "12-26 14h", "12-26 19h", "12-26 23h", "12-27 04h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h"], [1.451, 0.522, 0.833, 4.599, 8.706, 2.503, 1.054, -0.769, -0.554, 1.698, 0.767, 1.761, 2.004, 1.829, 2.24, 3.11, 0.334, 0.188, 2.557, 1.688, 3.204, 3.641, 1.063, 2.106], "#8B5FBF");
+  lineChart("chart-4h-nasdaq", ["12-22 11h", "12-22 18h", "12-23 00h", "12-23 11h", "12-23 18h", "12-24 00h", "12-24 05h", "12-24 15h", "12-24 21h", "12-25 04h", "12-25 15h", "12-25 21h", "12-26 04h", "12-26 14h", "12-26 19h", "12-26 23h", "12-27 04h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h", "12-29 19h"], [0.522, 0.833, 4.599, 8.706, 2.503, 1.054, -0.769, -0.554, 1.698, 0.767, 1.761, 2.004, 1.829, 2.24, 3.11, 0.334, 0.188, 2.557, 1.688, 3.204, 3.641, 1.063, 2.106, 1.744], "#8B5FBF");
   lineChart("chart-daily-nasdaq", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"], [1.298, -1.243, 2.299, -4.174, -2.633, -2.502, -1.408, -2.279, 1.246, 2.724, 2.863, 4.207, 1.438, 1.958, 1.811, -4.19, -2.393, -4.393, -1.201, -4.199, -5.986, -5.765, 0.935, 5.269, 0.357, 1.511, 1.878, 1.478, 3.423, 1.063], "#8B5FBF");
-  priceChart("chart-price-nasdaq", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"], [1.298, -1.243, 2.299, -4.174, -2.633, -2.279, 1.246, 2.724, 2.863, 4.207, 1.811, -4.19, -2.393, -4.393, -1.201, -5.765, 0.935, 5.269, 0.357, 1.511, 3.423, 1.063], [27165.0, 27190.75, 27481.0, 27743.5, 26936.5, 26486.0, 26623.25, 26440.25, 26107.5, 25887.75, 26391.0, 26218.5, 26591.5, 27653.0, 28077.25, 28061.0, 27792.25, 28036.25, 28277.0, null, 28125.0, 28081.75], ["NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", null, "NQH27.CME", "NQH27.CME"], "#8B5FBF");
+  priceChart("chart-price-nasdaq", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28", "2026-12-29"], [1.298, -1.243, 2.299, -4.174, -2.633, -2.279, 1.246, 2.724, 2.863, 4.207, 1.811, -4.19, -2.393, -4.393, -1.201, -5.765, 0.935, 5.269, 0.357, 1.511, 3.423, 1.063], [27165.0, 27190.75, 27481.0, 27743.5, 26936.5, 26486.0, 26623.25, 26440.25, 26107.5, 25887.75, 26391.0, 26218.5, 26591.5, 27653.0, 28077.25, 28061.0, 27792.25, 28036.25, 28277.0, null, 28125.0, 28002.75], ["NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQZ26.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", "NQH27.CME", null, "NQH27.CME", "NQH27.CME"], "#8B5FBF");
 };
       </script>
     </section>
@@ -596,41 +596,41 @@ TAB_INITS["nasdaq"] = function () {
     <section class="panel tab-panel" id="tab-bitcoin" style="--accent: #E8871E">
       <div class="panel-head">
         <h2>Bitcoin</h2>
-        <span class="timestamp">as of 2026-12-29T12:05:03+00:00</span>
+        <span class="timestamp">as of 2026-12-29T19:52:37+00:00</span>
       </div>
 
       <div class="panel-body">
         <div class="panel-left">
           <div class="score-row">
-            <div class="score">+11.03</div>
-            <span class="delta">▲ +0.47 vs prior run</span>
+            <div class="score">+8.61</div>
+            <span class="delta">▼ -2.42 vs prior run</span>
           </div>
 
-          <div class="price-line">O 48,638.79 · H 48,767.81 · L 48,123.30 · C 48,209.11 <span class="muted">(BTC-USD, 4h bars)</span></div>
+          <div class="price-line">O 48,221.36 · H 48,285.02 · L 47,685.06 · C 47,779.54 <span class="muted">(BTC-USD, 4h bars)</span></div>
 
           <div class="breakdown">
             <div>
               <span class="label">Bullish coverage</span>
-              <span class="value">38 articles, tone +0.13 (finbert)</span>
+              <span class="value">38 articles, tone +0.15 (finbert)</span>
             </div>
             <div>
               <span class="label">Bearish coverage</span>
-              <span class="value">31 articles, tone +0.33 (finbert)</span>
+              <span class="value">40 articles, tone +0.34 (finbert)</span>
             </div>
           </div>
 
           <div class="headlines">
             <span class="label">Top bullish headlines this run</span>
-            <ul><li><a href="https://news.google.com/rss/articles/CBMiiwJBVV95cUxPdFVKbUI0VkgxVk9CX3IzYUh6UFpaMDBZVjIwZlR1M2FCZThadmpaUjk0TTIxQWFuSWhOb3pMem5vS0UzV0FUSWR1WWdJekNTMmFzQUZRaEJPbjlSQXZUZTM5YzJNOExqWTZ2WDdyNnY0QUNGc1JqOGNFa3NpVDMyZUViaWdja2VzdjQwVHhyT0xRY180VGVfZ0xfTzBTUm5kYzNOdkg1Y1BZS0hhdVdSMm5tSENVNF9rQzZSeDFKNmRRXzFsQ1VOaHl0ZkpwejZudDlmTE9VS0pia1pSWHZhZlBtclRrZzZKTHRQQk9NTXNrYy1kN3Q2aElwWXVvR1UzYWxrWTBSN05EWU0?oc=5" target="_blank" rel="noopener">Crypto Market Today, Dec. 22: Bitcoin Climbs 10%, Zcash Surges Nearly 20% as Anthropic Releases New Crypto Security Research - The Motley Fool</a></li>
-<li><a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxOYVg0QkZmc3p2MENoYl9xejdUYzd2NmxxWERxaWl2VGJNSTFIaVVQZzNOYS1fYVA4X0Y4RVc4QnR3ZjdCaGktTEtuSld3R2tQQ3ZGX19fc2YxcVZNRE1jd0kyOVlpNGZoYXVYVHRUNGt5Z0ZQWHNpUnFEMF8tVHI4N1Z0M2hvNXMteEd0T3g1NDVlSHNQZmRlSzNJNXg0eGNuajBXdzVRdmYzOVNnY2V1bkVUZlJwYXRyYlBMel9yR042VTRJMTlXTm01dw?oc=5" target="_blank" rel="noopener">Bitcoin Surges as Institutional Demand, Short Covering, Clarity Act Progress Converge - WSJ</a></li>
-<li><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOR2VlQndSRko5Ym12SEY1cU0zak1Jd1JVZ19ISUtNaUhXaGZSc2RZb1J2b0RqWWJKV0tJcmdWQjI0NTJoWHZJYlNmUnVXU2VwS3Z6a0FDMlRvMGtOZHB0MUVMUFRRc01EdmZLcFdBYkZTQXV5WElLQjhTYXplZm9QVHNWbWwzX3IzT0ZqNVRzVmxQUFdSWjhvYTZoVDdYeDR2bEh3OWNyQ1ZRZTdZWF92TlpLM1l6a0U?oc=5" target="_blank" rel="noopener">Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - Nasdaq</a></li></ul>
+            <ul><li><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYVJfOFJkTkhocmJZbDdsbzZMZEd2NW0tbUJOME4xd3JpdGIwTHFUbGJvTzltTHlGZnEyTnd1aVBxNFVCYk1tYjJlUFp5RjNPRW0wZ3lpb0lVQnhRcnZHcUhEamF6WENtMDhvS213bTQzcVdMVXMteXJwQ2YxRUk0N2JTdGRraGxuUG9jS1hfUldJcGlxQXhGMkFPMmtyRXJITFoxSzJmTnk?oc=5" target="_blank" rel="noopener">Zcash Surges 60% in 2026 While Bitcoin Falls 44% - TradingView</a></li>
+<li><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnByMnl0ZklrRlV6WVFjQmZtSmhCNjFsR1NaZDliaWxMeUdWZFVyWFdyLUdUNy1vOGFpMlAyVk0xTWVCbkpMMXJYV3dPX00tbkNiQk5Lb0xYeXlLaE52MHh6d1ZHdnVwVm02UnJPQThaRDFlZDRKVGp2bVdMWlROS1BIQklpQWhsRWRvVA?oc=5" target="_blank" rel="noopener">MAGMA price surges 106% to $1 ahead of South Korea’s Upbit listing - Crypto News</a></li>
+<li><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxORFNUWFc3VVRKZEJiY2std195Y0d0R2ZUdGtGdUcyMVBnSGJOaG1xMndTbkJfX3otOWFmQnlTWm9YWDdGWUNCNHYwUW1MMTNYYmdHWmxyOFBPc19WWXo0YmpVSWJxbzMwVjF1T01heGYtNkRZTWpxSkZTRTJlZGlQaW9OaDhpaGJxU2dPSnpjMDRNeFJjNHlhdHZhSWRLNDVhVmtfNUFsTTFnMWJzUmhqV0tSVzhzU2c?oc=5" target="_blank" rel="noopener">BitVentures (NASDAQ:BVC) Surges 19.9%: Is Bitcoin Behind Tuesday's Penny Stock Run? - Kalkine</a></li></ul>
           </div>
 
           <div class="headlines">
             <span class="label">Top bearish headlines this run</span>
-            <ul><li><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxONWZlbE0teHlMZ0xtX0YydjM3SEJGc0ZUaTctYVh0NnRjTlltMVl0cmlmbHVBdTk4WjhEMkFpamt1N0JKZ1g5dnYxOUxiMkpwRzllRlltdnN3akRybVJCSXQ0cmJoZXVSZ1V4T1BjUXAxRG81RHlCYkkzdUgwZkhMamEzdHFCRThTa012a0tURE93NWZKcVNSQXBvTDVxRHRwRXprd0pfUzF2bllNcnd6R2lkT00za2lVenJDaHFpZ3R1RTdBNGt4eXViTWJiSzdX?oc=5" target="_blank" rel="noopener">1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen - The Motley Fool</a></li>
-<li><a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOb1hIbnNFNENlREJYQTFKd2s5cmhoSWNXcVhqX2FNMmlLSWNMRTI4X2RxeUlNM1BrajJHUTFXcFRsb3JxQjJlVHJvYTUwQzBSQW9iN0ZpZ2hMZ2lQbWtFT3ZkR1FjWEhjdE1uM3VQSTRHVzBKaVRLM1F1WTU5VE1MYzVfUU9TSEFla0dWbjZ1bzFzekxDUkNVRHRRTUpuNUl2SmhwTVZYNnA0cjh2RGZDZS1FMlg?oc=5" target="_blank" rel="noopener">Bitcoin Shorts Liquidated for $229 Million. Is $50,000 Next? - TradingView</a></li>
-<li><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1JZEdoeFBkbWRFUmQtZ25CT3JWV3oxWUlWU3J5eUFTcEtIMzJGRjJ2Zy1aSW92MWo5OGZzVlpuWm8wY2RIVTRhakJLYzRrQUZZQldWZXotQlFZa3F6ZE04eUFGZ2U1UDBneXFqUTE0WGhWLUl1RWc?oc=5" target="_blank" rel="noopener">Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour - Bitcoin Magazine</a></li></ul>
+            <ul><li><a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdlZvLWR4VTNDWDVwbk9PN3RBeGtJbndMZ0lTUzlRRDQ4bVJodjF3QWpLR1IwZ1liNzJlTWpqWkNWQ2dONjQ3MGVuVy1mTlNVVDVVNC1iQ1Z0bkFQZVlvZzZ6dGpQWW1TYmc2YU1XZGEtTVdUdVdPdmtSa2xsUk5uTGlhNzJ3ZC1sU1Z0X01WWnFHeklmVmVackpzX2R0ZVZsTmgyWVZhNms2QUVjM2hpVkVjclNTNVkxVGswTkl0X2VGQQ?oc=5" target="_blank" rel="noopener">Bitcoin long liquidations near $10 billion in Q4, second-highest on record - The Block</a></li>
+<li><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1JZEdoeFBkbWRFUmQtZ25CT3JWV3oxWUlWU3J5eUFTcEtIMzJGRjJ2Zy1aSW92MWo5OGZzVlpuWm8wY2RIVTRhakJLYzRrQUZZQldWZXotQlFZa3F6ZE04eUFGZ2U1UDBneXFqUTE0WGhWLUl1RWc?oc=5" target="_blank" rel="noopener">Bitcoin Price Flash Crash Sends BTC Toward $42,000 in Under an Hour - Bitcoin Magazine</a></li>
+<li><a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTXlPMWp5MENzRXRIUjAzQzF0TnA3alFzY0V0UHVsdWRPbE5ILWgtdU9BWUZBcHN2MXVTdlVFeWVMT3lTMWVHWDk2Z2drMm81V2pOdm1Rek1LSzExdmFoREZuVWVJb1hqQkFTdFRES2oxdl8wNFRyQWpad0R4Q1U0TWE5a0tRY0tYR2tUVEZDeHJiaktXWnlQZTh4T2hOWk9Vb0lVTjNfT3lxVGtUUmNuTXdYWi0ySTZGY3h6LW14ZWxpX0pQMUFQaWFfa1EyX29UTTd2d3RmaGhvYV9JTFlXcEtMeGJCRU0?oc=5" target="_blank" rel="noopener">Bitcoin Is Down Nearly 19% in a Month. Why Are Ethereum and Dogecoin Holding Up Better Than BTC? - 24/7 Wall St.</a></li></ul>
           </div>
         </div>
 
@@ -650,7 +650,7 @@ TAB_INITS["nasdaq"] = function () {
           <span class="muted small">as of 2026-12-29 · 5-trading-day windows, normal range = 1 std dev of own history</span>
         </div>
         <div class="signal-note">At least one series is inside its normal 5-day range.</div>
-        <div class="signal-lines mono"><div>Score 5-day change +1.94 (normal range ±3.51) · Price 5-day change -0.40% (normal range ±6.52%)</div><div>Expected sign +1 (price rises with the score) · Realized correlation +0.01 over 21 non-overlapping 5-day windows</div></div>
+        <div class="signal-lines mono"><div>Score 5-day change +1.94 (normal range ±3.51) · Price 5-day change -1.29% (normal range ±6.52%)</div><div>Expected sign +1 (price rises with the score) · Realized correlation +0.00 over 21 non-overlapping 5-day windows</div></div>
         <div class="muted small signal-caveat">Descriptive context, not a tested or contrarian signal. News tends to trail price, and with this little history the normal range is a rough estimate.</div>
       </div>
     
@@ -661,9 +661,9 @@ TAB_INITS["nasdaq"] = function () {
       </div>
       <script>
 TAB_INITS["bitcoin"] = function () {
-  lineChart("chart-4h-bitcoin", ["12-22 02h", "12-22 11h", "12-22 18h", "12-23 00h", "12-23 11h", "12-23 18h", "12-24 00h", "12-24 05h", "12-24 15h", "12-24 21h", "12-25 04h", "12-25 15h", "12-25 21h", "12-26 04h", "12-26 14h", "12-26 19h", "12-26 23h", "12-27 04h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h"], [13.454, 16.412, 11.837, 9.952, 6.251, 11.048, 6.988, 6.722, 9.693, 11.125, 10.231, 11.381, 10.519, 9.415, 10.861, 13.799, 12.536, 11.912, 6.899, 9.887, 9.481, 11.552, 10.568, 11.034], "#E8871E");
+  lineChart("chart-4h-bitcoin", ["12-22 11h", "12-22 18h", "12-23 00h", "12-23 11h", "12-23 18h", "12-24 00h", "12-24 05h", "12-24 15h", "12-24 21h", "12-25 04h", "12-25 15h", "12-25 21h", "12-26 04h", "12-26 14h", "12-26 19h", "12-26 23h", "12-27 04h", "12-27 15h", "12-27 20h", "12-28 05h", "12-28 18h", "12-29 02h", "12-29 12h", "12-29 19h"], [16.412, 11.837, 9.952, 6.251, 11.048, 6.988, 6.722, 9.693, 11.125, 10.231, 11.381, 10.519, 9.415, 10.861, 13.799, 12.536, 11.912, 6.899, 9.887, 9.481, 11.552, 10.568, 11.034, 8.614], "#E8871E");
   lineChart("chart-daily-bitcoin", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"], [10.322, 6.468, 9.788, 9.774, 9.38, 12.242, 10.556, 11.09, 8.062, 9.851, 9.16, 8.447, 6.818, 1.619, 8.944, 9.699, 11.033, 11.124, 9.36, 7.865, 8.942, 10.119, 13.901, 9.084, 8.632, 10.71, 11.653, 9.566, 10.516, 10.568], "#E8871E");
-  priceChart("chart-price-bitcoin", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"], [10.322, 6.468, 9.788, 9.774, 9.38, 12.242, 10.556, 11.09, 8.062, 9.851, 9.16, 8.447, 6.818, 1.619, 8.944, 9.699, 11.033, 11.124, 9.36, 7.865, 8.942, 10.119, 13.901, 9.084, 8.632, 10.71, 11.653, 9.566, 10.516, 10.568], [58255.1719, 61218.1211, 59776.9492, 52807.0312, 47906.3594, 42774.7617, 45908.8711, 47614.2617, 47485.3203, 48399.8906, 47405.3906, 46863.6484, 47556.4102, 47585.5, 46505.25, 45240.0, 43760.6289, 46067.2109, 45609.4609, 47122.8008, 46273.0781, 44959.6914, 45182.3398, 46892.2188, 48404.8711, 49458.8984, 49273.8984, 50235.3711, 48488.3594, 48209.1094], ["BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD"], "#E8871E");
+  priceChart("chart-price-bitcoin", ["2026-11-30", "2026-12-01", "2026-12-02", "2026-12-03", "2026-12-04", "2026-12-05", "2026-12-06", "2026-12-07", "2026-12-08", "2026-12-09", "2026-12-10", "2026-12-11", "2026-12-12", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-17", "2026-12-18", "2026-12-19", "2026-12-20", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-25", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-29"], [10.322, 6.468, 9.788, 9.774, 9.38, 12.242, 10.556, 11.09, 8.062, 9.851, 9.16, 8.447, 6.818, 1.619, 8.944, 9.699, 11.033, 11.124, 9.36, 7.865, 8.942, 10.119, 13.901, 9.084, 8.632, 10.71, 11.653, 9.566, 10.516, 10.568], [58255.1719, 61218.1211, 59776.9492, 52807.0312, 47906.3594, 42774.7617, 45908.8711, 47614.2617, 47485.3203, 48399.8906, 47405.3906, 46863.6484, 47556.4102, 47585.5, 46505.25, 45240.0, 43760.6289, 46067.2109, 45609.4609, 47122.8008, 46273.0781, 44959.6914, 45182.3398, 46892.2188, 48404.8711, 49458.8984, 49273.8984, 50235.3711, 48488.3594, 47779.5391], ["BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD", "BTC-USD"], "#E8871E");
 };
       </script>
     </section>
